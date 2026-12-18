@@ -82,7 +82,7 @@ Ryder for overtalt Valfir, til at følges ham i sine rejser. Da Ryder egentlig s
 Under rejsen gennem [[Zuvons Haller — Helvedes Lag|Zuvons Haller]] gav Ryder 7 ofre — ét for hvert af de 7 lag:
 
 - **1.** [[Finkel]]
-- **2.** Varme
+- **2.** At kunne føle varme
 - **3.** Sorg
 - **4.** Nostalgi
 - **5.** Tidsfornemmelse

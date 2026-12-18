@@ -74,7 +74,7 @@ Edwraith Ryder
 Tingene [[Ryder]] gav op i Zuvons Haller — 7 ofre for 7 lag:
 
 - **1.** [[Finkel]]
-- **2.** Varme
+- **2.** At kunne føle varme
 - **3.** Sorg
 - **4.** Nostalgi
 - **5.** Tidsfornemmelse
