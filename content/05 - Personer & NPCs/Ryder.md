@@ -78,6 +78,6 @@ Ryder for overtalt Valfir, til at følges ham i sine rejser. Da Ryder egentlig s
 ## Relaterede Dossiers (NotebookLM)
 
 - [[Ryder — Kære & Relationer]]
-- [[Ryder — Kerneværdier & Ofre i Helvede]]
+- [[Ryder — Kerneværdier]]
 - [[Jeff Feather Fry]]
 - [[Hjemby]]
