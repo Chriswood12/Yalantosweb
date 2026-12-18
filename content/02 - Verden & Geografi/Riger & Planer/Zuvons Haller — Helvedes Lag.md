@@ -68,3 +68,14 @@ sorg
 nostalgi
 tidsfornemmelse
 Edwraith Ryder
+
+## Ryders 7 ofre (7 ofre for 7 lag)
+
+Tingene [[Ryder]] gav op i Zuvons Haller — 7 ofre for 7 lag:
+
+- **1.** [[Finkel]]
+- **2.** Varme
+- **3.** Sorg
+- **4.** Nostalgi
+- **5.** Tidsfornemmelse
+- **6–7.** Edwraith Ryder *(navnet tæller for 2)*

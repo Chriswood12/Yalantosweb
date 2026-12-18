@@ -8,6 +8,8 @@ publish: true
 draft: false
 permalink: personer/ryder
 region: Gahjak
+aliases:
+- Edwraith Ryder
 sources:
 - dnd-noter-3
 - notebooklm
@@ -74,6 +76,17 @@ Ryder for overtalt Valfir, til at følges ham i sine rejser. Da Ryder egentlig s
 
 	- Hans første succesful dusør inkassering
 	- Første gang han blev sparket af en hest.
+
+## Ofre i Zuvons Haller (7 ofre for 7 lag)
+
+Under rejsen gennem [[Zuvons Haller — Helvedes Lag|Zuvons Haller]] gav Ryder 7 ofre — ét for hvert af de 7 lag:
+
+- **1.** [[Finkel]]
+- **2.** Varme
+- **3.** Sorg
+- **4.** Nostalgi
+- **5.** Tidsfornemmelse
+- **6–7.** Edwraith Ryder *(navnet tæller for 2)*
 
 ## Relaterede Dossiers (NotebookLM)
 
