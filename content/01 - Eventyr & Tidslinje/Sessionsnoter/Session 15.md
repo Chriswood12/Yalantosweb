@@ -31,7 +31,7 @@ pakt mellem døden og ilden
 
 [[Eversong]] distrahering 
 [[Calir]] sluttet sig til [[Coalitionen]]
-[[Garriel]] genintaget af [[Kaz]]
+[[Gerriol|Garriel]] genintaget af [[Kaz]]
 [[Andor]] næste store slag 
 
 6 rep points fra hakans crazy tale

@@ -10,6 +10,7 @@ permalink: personer/ryder
 region: Gahjak
 sources:
 - dnd-noter-3
+- notebooklm
 tags:
 - yalantos/npc
 - yalantos/pc
@@ -73,3 +74,10 @@ Ryder for overtalt Valfir, til at følges ham i sine rejser. Da Ryder egentlig s
 
 	- Hans første succesful dusør inkassering
 	- Første gang han blev sparket af en hest.
+
+## Relaterede Dossiers (NotebookLM)
+
+- [[Ryder — Kære & Relationer]]
+- [[Ryder — Kerneværdier & Ofre i Helvede]]
+- [[Jeff Feather Fry]]
+- [[Hjemby]]

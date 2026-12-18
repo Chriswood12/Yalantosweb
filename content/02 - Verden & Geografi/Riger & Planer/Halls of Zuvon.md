@@ -13,6 +13,7 @@ sources:
 - eolas-2.0
 - dnd-noter-3
 - world-anvil
+- notebooklm
 worldanvil_url: https://www.worldanvil.com/w/yalantos-chriswood97821/a/halls-of-zuvon-location
 worldanvil_images:
 - https://www.worldanvil.com/uploads/images/b5c8f7f4b77a3b7cb209cd6c090eda8e.png
@@ -38,3 +39,5 @@ Det siges at når man er glemt af alle folk nogensinde, så vil du forsvinde fra
 ## Kampagnenoter (DND Noter 3)
 
 formentlig helvede/underverdenen
+
+Se også: [[Zuvons Haller — Helvedes Lag]].

@@ -13,6 +13,7 @@ sources:
 - eolas-2.0
 - dnd-noter-3
 - world-anvil
+- notebooklm
 worldanvil_url: https://www.worldanvil.com/w/yalantos-chriswood97821/a/wildion-location
 worldanvil_images:
 - https://www.worldanvil.com/uploads/images/0971e492fa6489514c6f6cc9e559ced4.png
@@ -33,3 +34,7 @@ I Wildion bevæger du dig ikke nord, syd, øst og vest, men nærmere kun tætter
 ![[Pasted image 20230103175244.png]]
 
 Byer og civilisationer findes i høj grad i Wildion, og der er sammenarbejde mellem Wildion og [[Fladen]], som eksempelvis ses ved storbyen [[Mytheldain]].
+
+## NotebookLM / Supplerende Lore
+
+Et sideplan til *the material plane* — ligesom Feywild.

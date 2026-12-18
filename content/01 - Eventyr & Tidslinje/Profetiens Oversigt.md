@@ -11,6 +11,7 @@ aliases:
 - Prophecy overview
 sources:
 - dnd-noter-3
+- notebooklm
 tags:
 - yalantos/kampagne
 - yalantos/profeti
@@ -51,7 +52,7 @@ En kæde af udvalgte, kendt som **Kalathar**, skal bestige de **100 trin** i en 
 
 ---
 
-## 📕 **Codex Dolor** – Ritualet & Rytteren
+## 📕 **[[Codex Dolor]]** – Ritualet & Rytteren
 
 Codex Dolor beskriver et glemte ritual:  
 En **lich** kan frivilligt overføre sin **phylactery** til en ny bærer – som derved bliver **udødelig uden at dø**.

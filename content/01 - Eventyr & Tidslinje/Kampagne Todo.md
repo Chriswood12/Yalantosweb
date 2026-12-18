@@ -11,6 +11,7 @@ aliases:
 - Todo
 sources:
 - dnd-noter-3
+- notebooklm
 tags:
 - yalantos/kampagne
 - yalantos/todo
@@ -38,3 +39,9 @@ så falder jeres grundlægger i Coalitionens hænder.
 Og Crimmen vil dømme jer hårdere, end jeg nogensinde kunne.
 
 valget er jeres
+
+## Indkøb & Potions (NotebookLM)
+
+1 potion of speed ryder
+3 growth hakan
+2 supreme heal jarlow,

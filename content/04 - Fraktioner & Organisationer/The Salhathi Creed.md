@@ -11,6 +11,7 @@ aliases:
 - Salhathi Creed
 sources:
 - dnd-noter-3
+- notebooklm
 worldanvil_url: https://www.worldanvil.com/w/yalantos-chriswood97821/a/salhathi-creed-organization
 tags:
 - yalantos/fraktion
@@ -27,3 +28,5 @@ Ved at den flyver til HQ i [[Mortysha]] og vender tilbage med de nærmeste bount
 Tidsrammen for flyve turen er op til dig, Men aasø foreslog 6 dage.
 
 [[Salhathi]] er en organisation hvor de hovedsageligt snakker “Atathi” og “[[Snake-tongue]]”. Hvori den sidste har du kun kendskab til gennem navnet. Altså du ved at det eksisterer men ikke mere end det
+
+Se også: [[Salhathi Ordenens Ranksystem]].

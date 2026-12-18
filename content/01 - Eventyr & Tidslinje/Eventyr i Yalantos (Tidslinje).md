@@ -19,17 +19,17 @@ tags:
 
 ## Historiske Tidsaldre i Yalantos
 
-| Tidsperiode | Tidsalder | Aliasser / Begivenheder |
-|---|---|---|
-| Før tiden | [[Skabelsen]] | Skabelsen af Fladen, Guderne og [[Skabelsen af Yeldrassil\|Yeldrassil]] |
-| 0 – 1142 | [[Zilastran Alderen]] | Magiens Alder (afsluttet med Zilastra's Downfall under [[Pandemonium]]) |
-| 1142 – 1320 | Tintos Alderen | — |
-| 1320 – 1893 | Stjerne Alderen | Smedens Alder |
-| 1893 – 2304 | [[Dragernes Alder]] | Drage Alderen / Dracnian Age (afsluttet under [[Pandemonium]]) |
-| 2304 – 2561 | [[Gudekrigen]] | Krigen om [[Gavheim]] & [[Invasionen af Eversong]] |
-| 2561 – 2753 | Genopbygningen | Forladelsen |
-| 2753 – 3000 | Fredens Alder | — |
-| 3000 – 3172+ | Frihedens Alder | Eventyrets Alder — **[[Eventyret begynder]]** (år 3172) |
+| Tidsperiode  | Tidsalder             | Aliasser / Begivenheder                                                 |
+| ------------ | --------------------- | ----------------------------------------------------------------------- |
+| Før tiden    | [[Skabelsen]]         | Skabelsen af Fladen, Guderne og [[Skabelsen af Yeldrassil\|Yeldrassil]] |
+| 0 – 1142     | [[Zilastran Alderen]] | Magiens Alder (afsluttet med Zilastra's Downfall under [[Pandemonium]]) |
+| 1142 – 1320  | Tintos Alderen        | —                                                                       |
+| 1320 – 1893  | Stjerne Alderen       | Smedens Alder                                                           |
+| 1893 – 2304  | [[Dragernes Alder]]   | Drage Alderen / Dracnian Age (afsluttet under [[Pandemonium]])          |
+| 2304 – 2561  | [[Gudekrigen]]        | Krigen om [[Gavheim]] & [[Invasionen af Eversong]]                      |
+| 2561 – 2753  | Genopbygningen        | Forladelsen                                                             |
+| 2753 – 3000  | Fredens Alder         | —                                                                       |
+| 3000 – 3172+ | Frihedens Alder       | Eventyrets Alder — **[[Eventyret begynder]]** (år 3172)                 |
 
 ---
 

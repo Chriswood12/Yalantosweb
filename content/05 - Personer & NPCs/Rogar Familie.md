@@ -12,4 +12,4 @@ tags:
 - yalantos/npc
 ---
 
-En familie som er de politiske ledere i [[Garriel]]
+En familie som er de politiske ledere i [[Gerriol|Garriel]]
