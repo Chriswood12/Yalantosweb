@@ -1,0 +1,24 @@
+filters:
+  and:
+    - type == "npc"
+properties:
+  note.status:
+    displayName: Status
+  note.region:
+    displayName: Region
+  note.sources:
+    displayName: Kilder
+  note.aliases:
+    displayName: Aliasser
+views:
+  - type: table
+    name: NPCs & Personer
+    order:
+      - file.name
+      - status
+      - region
+      - sources
+      - aliases
+    sort:
+      - property: file.name
+        direction: ASC

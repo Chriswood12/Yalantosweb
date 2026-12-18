@@ -1,0 +1,25 @@
+filters:
+  or:
+    - type == "session"
+    - type == "timeline"
+    - type == "campaign"
+properties:
+  note.type:
+    displayName: Type
+  note.year:
+    displayName: År
+  note.sources:
+    displayName: Kilder
+views:
+  - type: table
+    name: Tidslinje, Kampagne & Sessionsnoter
+    order:
+      - file.name
+      - type
+      - year
+      - sources
+    sort:
+      - property: type
+        direction: DESC
+      - property: file.name
+        direction: ASC

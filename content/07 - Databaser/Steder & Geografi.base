@@ -1,0 +1,31 @@
+filters:
+  or:
+    - type == "continent"
+    - type == "country"
+    - type == "city"
+    - type == "landmark"
+    - type == "realm"
+properties:
+  note.type:
+    displayName: Type
+  note.region:
+    displayName: Region / Kontinent
+  note.status:
+    displayName: Status
+  note.sources:
+    displayName: Kilder
+views:
+  - type: table
+    name: Alle Steder (Grupperet)
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - sources
+    sort:
+      - property: file.name
+        direction: ASC

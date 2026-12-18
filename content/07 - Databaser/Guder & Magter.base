@@ -1,0 +1,30 @@
+filters:
+  or:
+    - type == "deity"
+    - type == "primordial"
+    - type == "demigod"
+    - type == "pantheon"
+properties:
+  note.type:
+    displayName: Kategori
+  note.pantheon:
+    displayName: Panteon
+  note.status:
+    displayName: Status
+  note.sources:
+    displayName: Kilder
+views:
+  - type: table
+    name: Guder, Primordials & Demiguder
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - pantheon
+      - status
+      - sources
+    sort:
+      - property: file.name
+        direction: ASC

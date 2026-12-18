@@ -1,0 +1,67 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.name != "index.md"'
+    - 'file.name != "PUBLISH_GUIDE.md"'
+
+properties:
+  note.type:
+    displayName: "Type"
+  note.status:
+    displayName: "Status"
+  note.publish:
+    displayName: "Publiceret"
+  note.draft:
+    displayName: "Kladde"
+  note.region:
+    displayName: "Region"
+  note.sources:
+    displayName: "Kilder"
+
+views:
+  - type: table
+    name: "Alle Noter"
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - publish
+      - region
+      - sources
+
+  - type: table
+    name: "Publicerede Noter"
+    filters:
+      and:
+        - 'publish == true'
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - permalink
+
+  - type: table
+    name: "Skjulte / Kladder"
+    filters:
+      and:
+        - 'draft == true'
+    sort:
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - sources

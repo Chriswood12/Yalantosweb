@@ -1,0 +1,21 @@
+filters:
+  and:
+    - type == "faction"
+properties:
+  note.status:
+    displayName: Status
+  note.sources:
+    displayName: Kilder
+  note.aliases:
+    displayName: Aliasser
+views:
+  - type: table
+    name: Fraktioner & Organisationer
+    order:
+      - file.name
+      - status
+      - sources
+      - aliases
+    sort:
+      - property: file.name
+        direction: ASC
